@@ -1,3 +1,4 @@
+
 /* =========================================================
    ALIANNA WAGGONER — RESUME
    BLACK / WHITE / SILVER / BLUE THEME
@@ -9,21 +10,22 @@
    ========================= */
 
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 html {
-  scroll-behavior: smooth;
+    scroll-behavior: smooth;
 }
 
 body {
-  font-family: Arial, sans-serif;
-  background: #000000;
-  color: #ffffff;
-  line-height: 1.6;
-  overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    background: #000000;
+    color: #ffffff;
+    line-height: 1.6;
+    overflow-x: hidden;
+    min-height: 100vh;
 }
 
 
@@ -32,151 +34,112 @@ body {
    ========================= */
 
 .navbar {
-  display: flex;
-  justify-content: flex-start;
-  align-items: center;
-  flex-wrap: wrap;
-
-  gap: 15px;
-
-  padding: 18px 35px;
-
-  position: sticky;
-  top: 0;
-
-  background: #111111;
-
-  border-bottom: 1px solid rgba(148, 185, 255, 0.25);
-
-  z-index: 1000;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 18px 35px;
+    position: sticky;
+    top: 0;
+    background: #111111;
+    border-bottom: 1px solid rgba(148, 185, 255, 0.25);
+    z-index: 1000;
 }
 
 .navbar a {
-  color: #ffffff;
-
-  text-decoration: none;
-
-  font-size: 1rem;
-
-  transition:
-    color 0.3s ease,
-    text-shadow 0.3s ease;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
 }
 
 .navbar a:hover {
-  color: #94b9ff;
-
-  text-shadow:
-    0 0 8px rgba(148, 185, 255, 0.8),
-    0 0 18px rgba(148, 185, 255, 0.4);
+    color: #94b9ff;
+    text-shadow:
+        0 0 8px rgba(148, 185, 255, 0.8),
+        0 0 18px rgba(148, 185, 255, 0.4);
 }
 
 
 /* =========================
    RESUME CONTAINER
+   PRESERVED FOR FUTURE USE
    ========================= */
 
 .resume-container {
-  width: 100%;
-  max-width: 1000px;
-
-  margin: 60px auto;
-
-  padding: 0 30px;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
 }
 
 
 /* =========================
-   HEADER
+   OLD RESUME HEADER
+   PRESERVED FOR FUTURE USE
    ========================= */
 
 .resume-header {
-  display: flex;
-
-  align-items: center;
-
-  gap: 35px;
-
-  margin-bottom: 45px;
-
-  flex-wrap: wrap;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 45px;
+    flex-wrap: wrap;
 }
 
-
-/* =========================
-   HEADSHOT
-   ========================= */
-
 .resume-headshot {
-  width: 170px;
-  height: auto;
+    width: 170px;
+    height: auto;
+    border-radius: 12px;
+    border: 2px solid transparent;
 
-  border-radius: 12px;
+    background:
+        linear-gradient(#000, #000) padding-box,
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #bfc3c9,
+            #777d86,
+            #ffffff,
+            #8e949d
+        ) border-box;
 
-  border: 2px solid transparent;
+    box-shadow:
+        0 0 12px rgba(148, 185, 255, 0.25),
+        0 10px 30px rgba(0, 0, 0, 0.7);
 
-  /*
-     Silver gradient border
-  */
-
-  background:
-    linear-gradient(#000, #000) padding-box,
-    linear-gradient(
-      135deg,
-      #ffffff,
-      #bfc3c9,
-      #777d86,
-      #ffffff,
-      #8e949d
-    ) border-box;
-
-  box-shadow:
-    0 0 12px rgba(148, 185, 255, 0.25),
-    0 10px 30px rgba(0, 0, 0, 0.7);
-
-  transition:
-    transform 0.35s ease,
-    box-shadow 0.35s ease;
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
 }
 
 .resume-headshot:hover {
-  transform: scale(1.03);
+    transform: scale(1.03);
 
-  box-shadow:
-    0 0 20px rgba(148, 185, 255, 0.7),
-    0 0 40px rgba(148, 185, 255, 0.25),
-    0 15px 35px rgba(0, 0, 0, 0.8);
+    box-shadow:
+        0 0 20px rgba(148, 185, 255, 0.7),
+        0 0 40px rgba(148, 185, 255, 0.25),
+        0 15px 35px rgba(0, 0, 0, 0.8);
 }
 
-
-/* =========================
-   HEADER TEXT
-   ========================= */
-
 .resume-header-text {
-  flex: 1;
-  min-width: 250px;
+    flex: 1;
+    min-width: 250px;
 }
 
 .resume-header-text h1 {
-  font-size: 2.8rem;
+    font-size: 2.8rem;
+    color: #94b9ff;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
 
-  color: #94b9ff;
-
-  letter-spacing: 2px;
-
-  margin-bottom: 8px;
-
-  text-shadow:
-    0 0 12px rgba(148, 185, 255, 0.35);
+    text-shadow:
+        0 0 12px rgba(148, 185, 255, 0.35);
 }
 
 .resume-header-text p {
-  font-size: 1.1rem;
-
-  color: #ffffff;
-
-  line-height: 1.7;
+    font-size: 1.1rem;
+    color: #ffffff;
+    line-height: 1.7;
 }
 
 
@@ -185,26 +148,24 @@ body {
    ========================= */
 
 .divider {
-  height: 2px;
+    height: 2px;
+    border: none;
+    margin: 35px 0;
 
-  border: none;
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #777d86,
+            #ffffff,
+            #94b9ff,
+            #ffffff,
+            #777d86,
+            transparent
+        );
 
-  margin: 35px 0;
-
-  background:
-    linear-gradient(
-      90deg,
-      transparent,
-      #777d86,
-      #ffffff,
-      #94b9ff,
-      #ffffff,
-      #777d86,
-      transparent
-    );
-
-  box-shadow:
-    0 0 10px rgba(148, 185, 255, 0.35);
+    box-shadow:
+        0 0 10px rgba(148, 185, 255, 0.35);
 }
 
 
@@ -213,88 +174,60 @@ body {
    ========================= */
 
 h2 {
-  color: #94b9ff;
+    color: #94b9ff;
+    font-size: 1.9rem;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
 
-  font-size: 1.9rem;
-
-  letter-spacing: 1px;
-
-  margin-bottom: 18px;
-
-  text-shadow:
-    0 0 10px rgba(148, 185, 255, 0.3);
+    text-shadow:
+        0 0 10px rgba(148, 185, 255, 0.3);
 }
 
 
 /* =========================
-   TABLES
+   OLD RESUME TABLES
+   PRESERVED FOR FUTURE USE
    ========================= */
 
 .resume-table {
-  width: 100%;
-
-  border-collapse: collapse;
-
-  margin-bottom: 30px;
-
-  background: rgba(255, 255, 255, 0.015);
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background: rgba(255, 255, 255, 0.015);
 }
-
-
-/* TABLE CELLS */
 
 .resume-table td {
-  padding: 12px 15px;
-
-  vertical-align: top;
-
-  border-bottom: 1px solid #333333;
-
-  color: #ffffff;
+    padding: 12px 15px;
+    vertical-align: top;
+    border-bottom: 1px solid #333333;
+    color: #ffffff;
 }
-
-
-/* LEFT COLUMN */
 
 .resume-table td:first-child {
-  width: 28%;
+    width: 28%;
+    font-weight: bold;
+    color: #94b9ff;
+    border-left: 3px solid transparent;
 
-  font-weight: bold;
-
-  color: #94b9ff;
-
-  border-left: 3px solid transparent;
-
-  /*
-     Silver-to-blue gradient border
-  */
-
-  border-image:
-    linear-gradient(
-      180deg,
-      #ffffff,
-      #9da3aa,
-      #94b9ff
-    ) 1;
+    border-image:
+        linear-gradient(
+            180deg,
+            #ffffff,
+            #9da3aa,
+            #94b9ff
+        ) 1;
 }
-
-
-/* RIGHT COLUMN */
 
 .resume-table td:nth-child(2) {
-  color: #ffffff;
+    color: #ffffff;
 }
 
-
-/* TABLE HOVER */
-
 .resume-table tr {
-  transition:
-    background 0.25s ease;
+    transition: background 0.25s ease;
 }
 
 .resume-table tr:hover {
-  background: rgba(148, 185, 255, 0.06);
+    background: rgba(148, 185, 255, 0.06);
 }
 
 
@@ -303,41 +236,28 @@ h2 {
    ========================= */
 
 .resume-skills {
-  list-style: none;
-
-  margin-bottom: 35px;
-
-  padding: 0;
+    list-style: none;
+    margin-bottom: 35px;
+    padding: 0;
 }
 
 .resume-skills li {
-  margin-bottom: 10px;
-
-  color: #ffffff;
-
-  padding-left: 20px;
-
-  position: relative;
+    margin-bottom: 10px;
+    color: #ffffff;
+    padding-left: 20px;
+    position: relative;
 }
 
-
-/* BLUE BULLET */
-
 .resume-skills li::before {
-  content: "◆";
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: #94b9ff;
+    font-size: 0.65rem;
+    top: 4px;
 
-  position: absolute;
-
-  left: 0;
-
-  color: #94b9ff;
-
-  font-size: 0.65rem;
-
-  top: 4px;
-
-  text-shadow:
-    0 0 8px rgba(148, 185, 255, 0.7);
+    text-shadow:
+        0 0 8px rgba(148, 185, 255, 0.7);
 }
 
 
@@ -346,11 +266,11 @@ h2 {
    ========================= */
 
 .resume-container p {
-  color: #ffffff;
+    color: #ffffff;
 }
 
 .resume-container strong {
-  color: #ffffff;
+    color: #ffffff;
 }
 
 
@@ -359,86 +279,71 @@ h2 {
    ========================= */
 
 .resume-container a {
-  color: #94b9ff;
+    color: #94b9ff;
+    text-decoration: none;
 
-  text-decoration: none;
-
-  transition:
-    color 0.3s ease,
-    text-shadow 0.3s ease;
+    transition:
+        color 0.3s ease,
+        text-shadow 0.3s ease;
 }
 
 .resume-container a:hover {
-  color: #ffffff;
+    color: #ffffff;
 
-  text-shadow:
-    0 0 10px rgba(148, 185, 255, 0.8);
+    text-shadow:
+        0 0 10px rgba(148, 185, 255, 0.8);
 }
 
 
 /* =========================
    DOWNLOAD PDF BUTTON
+   PRESERVED FOR FUTURE USE
    ========================= */
 
 .download-button {
-  display: inline-block;
+    display: inline-block;
+    padding: 15px 38px;
+    margin-top: 20px;
+    border: 2px solid transparent;
+    border-radius: 40px;
 
-  padding: 15px 38px;
+    background:
+        linear-gradient(#000000, #000000) padding-box,
+        linear-gradient(
+            135deg,
+            #ffffff,
+            #c7cbd1,
+            #777d86,
+            #ffffff,
+            #9da3aa
+        ) border-box;
 
-  margin-top: 20px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.05rem;
+    letter-spacing: 1.5px;
 
-  border: 2px solid transparent;
-
-  border-radius: 40px;
-
-  /*
-     Silver gradient border
-  */
-
-  background:
-    linear-gradient(#000000, #000000) padding-box,
-    linear-gradient(
-      135deg,
-      #ffffff,
-      #c7cbd1,
-      #777d86,
-      #ffffff,
-      #9da3aa
-    ) border-box;
-
-  color: #ffffff;
-
-  text-decoration: none;
-
-  font-size: 1.05rem;
-
-  letter-spacing: 1.5px;
-
-  transition:
-    background 0.3s ease,
-    color 0.3s ease,
-    transform 0.3s ease,
-    box-shadow 0.3s ease;
+    transition:
+        background 0.3s ease,
+        color 0.3s ease,
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
 }
 
-
-/* BUTTON HOVER */
-
 .download-button:hover {
-  background:
-    linear-gradient(
-      135deg,
-      #94b9ff,
-      #6f9cf0
-    );
+    background:
+        linear-gradient(
+            135deg,
+            #94b9ff,
+            #6f9cf0
+        );
 
-  color: #000000;
+    color: #000000;
+    transform: translateY(-2px);
 
-  transform: translateY(-2px);
-
-  box-shadow:
-    0 0 15px rgba(148, 185, 255, 0.7),
-    0 0 30px rgba(148, 185, 255, 0.35);
+    box-shadow:
+        0 0 15px rgba(148, 185, 255, 0.7),
+        0 0 30px rgba(148, 185, 255, 0.35);
 }
 
 
@@ -447,36 +352,53 @@ h2 {
    ========================= */
 
 .resume-download {
-  text-align: center;
+    text-align: center;
+    margin-top: 50px;
+    padding-top: 35px;
+    border-top: 1px solid transparent;
 
-  margin-top: 50px;
-
-  padding-top: 35px;
-
-  border-top: 1px solid transparent;
-
-  border-image:
-    linear-gradient(
-      90deg,
-      transparent,
-      #777d86,
-      #ffffff,
-      #94b9ff,
-      #ffffff,
-      #777d86,
-      transparent
-    ) 1;
+    border-image:
+        linear-gradient(
+            90deg,
+            transparent,
+            #777d86,
+            #ffffff,
+            #94b9ff,
+            #ffffff,
+            #777d86,
+            transparent
+        ) 1;
 }
+
+
+/* =========================================================
+   CANVA RESUME EMBED
+   FULL WIDTH / LARGE VIEW
+   ========================================================= */
+
+.acting-resume {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.acting-resume h2 {
+    display: none;
+}
+
 .canva-resume {
     position: relative;
     width: 100%;
-    height: 85vh;
+    height: calc(100vh - 75px);
+    min-height: 500px;
     padding: 0;
-    margin: 0 auto;
+    margin: 0;
     overflow: hidden;
-    border-radius: 6px;
-    border: 1px solid #94b9ff;
-    box-shadow: 0 2px 12px rgba(148, 185, 255, 0.15);
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
 }
 
 .canva-resume iframe {
@@ -486,7 +408,10 @@ h2 {
     top: 0;
     left: 0;
     border: none;
+    padding: 0;
+    margin: 0;
 }
+
 
 /* =========================
    MOBILE
@@ -494,78 +419,64 @@ h2 {
 
 @media (max-width: 768px) {
 
-  .navbar {
-    justify-content: flex-start;
+    .navbar {
+        justify-content: flex-start;
+        gap: 10px;
+        padding: 15px 12px;
+    }
 
-    gap: 10px;
+    .navbar a {
+        font-size: 0.9rem;
+    }
 
-    padding: 15px 12px;
-  }
+    .resume-container {
+        margin: 0;
+        padding: 0;
+    }
 
-  .navbar a {
-    font-size: 0.9rem;
-  }
+    .resume-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
 
+    .resume-headshot {
+        width: 140px;
+    }
 
-  .resume-container {
-    margin: 40px auto;
+    .resume-header-text h1 {
+        font-size: 2.2rem;
+    }
 
-    padding: 0 18px;
-  }
+    .resume-header-text p {
+        font-size: 1rem;
+    }
 
+    h2 {
+        font-size: 1.55rem;
+    }
 
-  .resume-header {
-    flex-direction: column;
+    .resume-table {
+        font-size: 0.95rem;
+    }
 
-    text-align: center;
+    .resume-table td {
+        padding: 10px 8px;
+    }
 
-    gap: 20px;
-  }
+    .resume-table td:first-child {
+        width: 35%;
+    }
 
+    .download-button {
+        padding: 14px 28px;
+        font-size: 1rem;
+    }
 
-  .resume-headshot {
-    width: 140px;
-  }
-
-
-  .resume-header-text h1 {
-    font-size: 2.2rem;
-  }
-
-
-  .resume-header-text p {
-    font-size: 1rem;
-  }
-
-
-  h2 {
-    font-size: 1.55rem;
-  }
-
-
-  /*
-     Make resume tables easier to read
-     on smaller screens.
-  */
-
-  .resume-table {
-    font-size: 0.95rem;
-  }
-
-  .resume-table td {
-    padding: 10px 8px;
-  }
-
-  .resume-table td:first-child {
-    width: 35%;
-  }
-
-
-  .download-button {
-    padding: 14px 28px;
-
-    font-size: 1rem;
-  }
+    .canva-resume {
+        height: calc(100vh - 95px);
+        min-height: 450px;
+    }
 }
 
 
@@ -575,68 +486,54 @@ h2 {
 
 @media (max-width: 480px) {
 
-  .navbar {
-    gap: 8px;
+    .navbar {
+        gap: 8px;
+        padding: 12px 10px;
+    }
 
-    padding: 12px 10px;
-  }
+    .navbar a {
+        font-size: 0.82rem;
+    }
 
-  .navbar a {
-    font-size: 0.82rem;
-  }
+    .resume-container {
+        padding: 0;
+    }
 
+    .resume-header-text h1 {
+        font-size: 1.9rem;
+    }
 
-  .resume-container {
-    padding: 0 14px;
-  }
+    h2 {
+        font-size: 1.4rem;
+    }
 
+    .resume-table,
+    .resume-table tbody,
+    .resume-table tr,
+    .resume-table td {
+        display: block;
+        width: 100%;
+    }
 
-  .resume-header-text h1 {
-    font-size: 1.9rem;
-  }
+    .resume-table td:first-child {
+        border-left: none;
+        border-bottom: none;
+        padding-bottom: 3px;
+        padding-top: 12px;
+    }
 
+    .resume-table td:nth-child(2) {
+        padding-top: 3px;
+        padding-bottom: 12px;
+    }
 
-  h2 {
-    font-size: 1.4rem;
-  }
+    .download-button {
+        width: 100%;
+        text-align: center;
+    }
 
-
-  /*
-     Stack table information
-     when the screen gets very narrow.
-  */
-
-  .resume-table,
-  .resume-table tbody,
-  .resume-table tr,
-  .resume-table td {
-    display: block;
-
-    width: 100%;
-  }
-
-
-  .resume-table td:first-child {
-    border-left: none;
-
-    border-bottom: none;
-
-    padding-bottom: 3px;
-
-    padding-top: 12px;
-  }
-
-
-  .resume-table td:nth-child(2) {
-    padding-top: 3px;
-
-    padding-bottom: 12px;
-  }
-
-
-  .download-button {
-    width: 100%;
-
-    text-align: center;
-  }
+    .canva-resume {
+        height: calc(100vh - 110px);
+        min-height: 400px;
+    }
 }
