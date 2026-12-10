@@ -943,5 +943,24 @@ section {
     font-size: 1.7rem;
   }
 
+}/* TABLETS */
+
+@media (max-width: 900px) {
+    .gallery {
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    }
+}
+
+/* PHONES */
+
+@media (max-width: 600px) {
+    .gallery {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 12px;
+    }
+
+    .gallery img {
+        height: 170px !important;
+    }
 }
 ```
